@@ -1,0 +1,21 @@
+
+# Sample Meal Plan Document
+
+## Budget-Friendly Indian Meals
+
+### Breakfast Options
+- Poha with peanuts and vegetables (₹20 per serving)
+- Upma with sambhar (₹25 per serving)
+- Paratha with curd (₹30 per serving)
+
+### Lunch Options
+- Dal Rice with pickle (₹40 per serving)
+- Vegetable pulao (₹50 per serving)
+- Chole with rice (₹45 per serving)
+
+### Dinner Options
+- Khichdi with papad (₹35 per serving)
+- Roti with dal and sabzi (₹50 per serving)
+
+## Weekly Budget Estimate
+For a family of 4: ₹3500-4000 per week

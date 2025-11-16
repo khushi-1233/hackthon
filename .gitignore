@@ -1,0 +1,42 @@
+# ===== OS & Editor =====
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Editor folders
+.vscode/
+.idea/
+
+# ===== Environment / Secrets =====
+.env
+.env.local
+config/local.env
+
+# ===== Dependencies & Build =====
+node_modules/
+vendor/
+dist/
+build/
+target/
+
+# ===== Logs and runtime files =====
+*.log
+*.tmp
+logs/
+*.lock
+
+# ===== Language / Platform Specific =====
+# Python
+__pycache__/
+*.pyc
+venv/
+# Java
+*.class
+/bin/
+/out/
+/target/
+/*.jar
+
+# ===== Misc =====
+*.backup
+*.swp     # vim swap files

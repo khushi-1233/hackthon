@@ -1,0 +1,88 @@
+| Ingredient               | Category    | Avg. Price (INR/unit) |
+| ------------------------ | ----------- | --------------------- |
+| Tomato                   | Vegetable   | ₹40/kg                |
+| Onion                    | Vegetable   | ₹35/kg                |
+| Potato                   | Vegetable   | ₹28/kg                |
+| Cauliflower              | Vegetable   | ₹50/kg                |
+| Spinach                  | Vegetable   | ₹60/kg                |
+| Cabbage                  | Vegetable   | ₹35/kg                |
+| Eggplant (Brinjal)       | Vegetable   | ₹60/kg                |
+| Green Beans              | Vegetable   | ₹70/kg                |
+| Peas                     | Vegetable   | ₹80/kg                |
+| Carrot                   | Vegetable   | ₹50/kg                |
+| Bitter Gourd             | Vegetable   | ₹60/kg                |
+| Bottle Gourd             | Vegetable   | ₹45/kg                |
+| Lady Finger (Okra)       | Vegetable   | ₹70/kg                |
+| Pumpkin                  | Vegetable   | ₹40/kg                |
+| Moringa (Drumstick)      | Vegetable   | ₹80/kg                |
+| Ginger                   | Vegetable   | ₹100/kg               |
+| Garlic                   | Vegetable   | ₹190/kg               |
+| Green Chili              | Vegetable   | ₹70/kg                |
+| Fresh Coriander          | Vegetable   | ₹120/kg               |
+| Coconut                  | Fruit/Nut   | ₹40/unit              |
+| Banana                   | Fruit       | ₹40/dozen             |
+| Apple                    | Fruit       | ₹160/kg               |
+| Lemon                    | Fruit       | ₹60/kg                |
+| Mango                    | Fruit       | ₹120/kg               |
+| Rice (Basmati)           | Grain       | ₹90/kg                |
+| Rice (Sona Masoori)      | Grain       | ₹60/kg                |
+| Wheat Flour (Atta)       | Grain       | ₹34/kg                |
+| Semolina (Sooji)         | Grain       | ₹40/kg                |
+| Beaten Rice (Poha)       | Grain       | ₹58/kg                |
+| Vermicelli               | Grain       | ₹70/kg                |
+| Puffed Rice              | Grain       | ₹55/kg                |
+| Lentil (Masoor Dal)      | Protein     | ₹110/kg               |
+| Lentil (Toor Dal)        | Protein     | ₹120/kg               |
+| Lentil (Moong Dal)       | Protein     | ₹130/kg               |
+| Chickpeas (Chana)        | Protein     | ₹82/kg                |
+| Kidney Beans (Rajma)     | Protein     | ₹160/kg               |
+| Black Gram (Urad Dal)    | Protein     | ₹115/kg               |
+| Green Gram (Whole Moong) | Protein     | ₹140/kg               |
+| Soya Bean                | Protein     | ₹90/kg                |
+| Paneer                   | Dairy       | ₹460/kg               |
+| UHT Milk                 | Dairy       | ₹75/liter             |
+| Curd (Dahi)              | Dairy       | ₹70/kg                |
+| Ghee                     | Dairy       | ₹645/liter            |
+| Butter                   | Dairy       | ₹580/kg               |
+| Cheese                   | Dairy       | ₹570/kg               |
+| Mustard Oil              | Oil         | ₹160/liter            |
+| Sunflower Oil            | Oil         | ₹150/liter            |
+| Groundnut Oil            | Oil         | ₹170/liter            |
+| Coconut Oil              | Oil         | ₹200/liter            |
+| Cumin Seeds              | Spice       | ₹554/kg               |
+| Mustard Seeds            | Spice       | ₹110/kg               |
+| Coriander Seeds          | Spice       | ₹175/kg               |
+| Fennel Seeds             | Spice       | ₹210/kg               |
+| Fenugreek Seeds          | Spice       | ₹130/kg               |
+| Black Pepper             | Spice       | ₹715/kg               |
+| Cardamom                 | Spice       | ₹1200/kg              |
+| Cloves                   | Spice       | ₹920/kg               |
+| Cinnamon                 | Spice       | ₹700/kg               |
+| Star Anise               | Spice       | ₹600/kg               |
+| Nutmeg                   | Spice       | ₹1,025/kg             |
+| Mace                     | Spice       | ₹1,180/kg             |
+| Turmeric Powder          | Spice       | ₹175/kg               |
+| Red Chili Powder         | Spice       | ₹160/kg               |
+| Dried Red Chili          | Spice       | ₹220/kg               |
+| Asafoetida (Hing)        | Spice       | ₹2,100/kg             |
+| Curry Leaves             | Spice/Herb  | ₹130/kg               |
+| Tamarind                 | Spice/Other | ₹245/kg               |
+| Saffron                  | Spice       | ₹230,000/kg           |
+| Poppy Seeds              | Spice       | ₹1,200/kg             |
+| Ajwain (Carom)           | Spice       | ₹175/kg               |
+| Bay Leaf                 | Spice       | ₹110/kg               |
+| Sesame Seeds             | Spice       | ₹220/kg               |
+| Dill Seeds               | Spice       | ₹108/kg               |
+| Black Salt               | Spice/Other | ₹60/kg                |
+| White Salt               | Spice/Other | ₹25/kg                |
+| Sugar (Refined)          | Sweetener   | ₹50/kg                |
+| Jaggery                  | Sweetener   | ₹55/kg                |
+| Cashew Nuts              | Nut         | ₹880/kg               |
+| Almonds                  | Nut         | ₹950/kg               |
+| Peanuts                  | Nut         | ₹110/kg               |
+| Raisins                  | Dry Fruit   | ₹180/kg               |
+| Dates                    | Dry Fruit   | ₹240/kg               |
+| Eggs                     | Protein     | ₹55/dozen             |
+| Chicken                  | Protein     | ₹180/kg               |
+| Fish (Rohu)              | Protein     | ₹240/kg               |
+| Mutton                   | Protein     | ₹580/kg               |
